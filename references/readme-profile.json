@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 069｜Vivid Smear Window: places the key subject and relationship of a photo inside an irregular painted window made of a few bold, wide flat-brush strokes with visible bristle marks, dry-brush breaks, ragged edges and bare paper showing through, then draws the subject with fine, slightly searching hand-drawn contours over bright watercolour or gouache colour with a few thicker oil-like dabs, letting spires, leaves, limbs or other key parts break out past the brushed edge; colours are the brightest, most alive hues in the photo lifted into clear sky blue, lake teal, fresh green, warm yellow, coral and peach on a large warm-white ground, with a few words in fine, loose editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-069 or asks for broad brush-stroke window, vivid painterly editorial or bright gouache-and-line illustration from a photo.",
-  "short_description": "鲜彩涂抹窗：大号粗笔刷出不规则绘画视窗，纤细描边和鲜活色彩让主体从笔触里越界而出",
+  "short_description": "鲜亮斜色带·宽排刷干刷·潮牌开季海报：大号粗笔刷出不规则绘画视窗，纤细描边和鲜活色彩让主体从笔触里越界而出",
   "zh-CN": {
-    "name": "鲜彩涂抹窗",
+    "name": "鲜亮斜色带·宽排刷干刷·潮牌开季海报",
+    "old_name": "鲜彩涂抹窗",
+    "open": "几道鲜亮的宽排刷斜扫过白纸，边缘毛躁地露着白。细笔勾的人像嵌在色带里，发丝伸到边外。",
+    "points": [
+      {
+        "title": "把红方块扫成斜刷底",
+        "text": "短发黑白照那张，原图里有两块方正的橘红色块。成品把它们扫成斜着的粗刷痕，拖着笔毛纹。原本盖在嘴唇和下巴上的红块退去当底衬，脸露了出来。斜刷顺着侧头往右上扫，比硬框更有冲力。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "灰蓝天换成了亮黄斜带",
+        "text": "仰拍绿裤子男生那张，灰蓝天意外换成亮黄斜带。黄底和重墨聚在中间，四周空着排手写字。重色和大字不打架，双脚踏出黄带更有劲。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "新手常写「水彩晕染底」，画出软塌塌的一团色斑。改法是点名用宽排刷斜着干刷，留出笔毛纹。再用细线勾人像跨出刷痕，粗细反差就出来了。",
+    "trick_prompt": "白底用宽排刷斜扫鲜亮色带，保留笔毛纹和毛躁露白；主体用细线勾勒并局部厚涂，轮廓越出刷痕，空白处斜排手写字。",
+    "when": "背景单一、姿态舒展的照片就能用：风吹起长发的人像，或仰拍的街头穿搭。",
     "tagline": "用几笔宽大的粗刷刷出一扇画窗，让照片里的主体带着鲜亮色彩从笔触里走出来。",
     "look": "画面中间是几笔宽排刷直接刷出的不规则色块，能看清刷痕、笔毛纹、干刷断裂和露白，像一扇没关严的窗。主体用纤细、略带寻找感的手绘线勾出，里面是明亮的水彩或水粉色，少数焦点处有厚一点的油画笔触；尖顶、枝叶、手臂等局部会伸出刷痕边界。颜色取照片里最亮最鲜活的那几种，提成天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉，周围是大片暖白。几行纤细、松弛的编辑字体沿刷痕方向或在留白里错落排开。",
     "traits": [
