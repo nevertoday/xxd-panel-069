@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 069｜Vivid Smear Window
+# XXD Panel 069｜Bright Diagonal Bands · Broad Dry Brush · Streetwear Poster
 
 **Brushes a bold painted window with a few wide strokes and lets your subject step out of it in bright colour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A few bright strokes from a broad wash brush cut diagonally across white paper, leaving rough dry-brush edges with exposed white. A portrait sketched in fine lines sits inside the bands, with strands of hair spilling past the edge.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Red blocks swept into diagonal strokes"><br><strong>Red blocks swept into diagonal strokes</strong><br>In the black-and-white portrait of the person with short hair, the original photo has two boxy orange-red blocks. The finished piece sweeps them into thick diagonal dry-brush strokes trailing clearly visible bristle marks. The red block that covered the lips and chin pulls back to act as the backdrop, leaving the face clear. Sweeping up and to the right with the tilt of the head, the slanted marks have far more momentum than rigid frames.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Grey-blue sky turned into a bright yellow band"><br><strong>Grey-blue sky turned into a bright yellow band</strong><br>In the low-angle shot of the person in green trousers, the grey-blue sky is unexpectedly replaced by a bright yellow diagonal band. The yellow ground and heavy ink stay gathered in the centre, leaving open space around the edges for handwritten text. The dark tones and large lettering never clash, and the feet stepping out beyond the yellow band give the pose extra punch.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often ask for a “soft watercolour wash background” and end up with a soggy, lifeless blot of colour. Instead, name a broad wash brush and diagonal dry-brush strokes so the bristle texture stays visible. Then sketch the portrait with fine contour lines that extend past the brush marks, and the contrast between bold strokes and fine lines snaps right into place.
+
+Copy this line:
+
+> On a white ground, sweep bright diagonal colour bands with a broad wash brush using dry-brush strokes, keeping visible bristle texture and rough edges with exposed white. Outline the subject with fine contour lines and add small touches of thick impasto in places, letting the contours extend past the brush marks. Place handwritten text diagonally in the empty space.
+
+**When to use it:** Works well on photos with a simple background and a relaxed, expansive pose, like portraits with long, wind-blown hair or low-angle streetwear shots.
+
+**Formerly:** Vivid Smear Window<br>**Keywords:** Broad brush marks · Irregular window · Lively colour · Fine contour · Natural overflow · Warm-white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 069 prompt.
 
-- **What it looks like:** At the centre is an irregular block made of a few wide flat-brush strokes, with clear brush marks, bristle texture, dry-brush breaks and bare paper showing, like a window left ajar. The subject is outlined in fine, slightly searching hand-drawn lines and filled with bright watercolour or gouache, with a few thicker oil-like dabs at focal points; spires, leaves, arms and similar parts reach past the brushed edge. Colours are the brightest, liveliest ones in the photo, lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, surrounded by wide warm white. A few lines of fine, loose editorial type step along the stroke direction or sit in the open space.
-- **Keywords:** Broad brush marks · Irregular window · Lively colour · Fine contour · Natural overflow · Warm-white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

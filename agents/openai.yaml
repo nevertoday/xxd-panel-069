@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-069"
   short_description: "鲜亮斜色带·宽排刷干刷·潮牌开季海报：大号粗笔刷出不规则绘画视窗，纤细描边和鲜活色彩让主体从笔触里越界而出"
-  default_prompt: "Use $xxd-panel-069 to turn my photo into Vivid Smear Window artwork."
+  default_prompt: "Use $xxd-panel-069 to turn my photo into Bright Diagonal Bands artwork."
 
 policy:
   allow_implicit_invocation: true
